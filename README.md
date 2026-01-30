@@ -1,5 +1,5 @@
-# Git Klaudia Piankowska 28335
-
-Pierwszy commit
-Druga linia
-Zmiana branchu na feature
+LINIA KONFLIKTOWA - feature2
+LINIA KONFLIKTOWA - feature2
+LINIA KONFLIKTOWA - feature2
+LINIA KONFLIKTOWA - feature2
+LINIA KONFLIKTOWA - feature2
